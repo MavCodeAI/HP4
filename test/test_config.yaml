@@ -1,0 +1,99 @@
+# Test Configuration
+name: hisaab_plus_tests
+description: Test configuration for HisaabPlus app
+
+# Test environment setup
+test:
+  # Test directories
+  unit_tests: test/
+  widget_tests: test/widgets/
+  integration_tests: integration_test/
+  
+  # Test data
+  fixtures: test/fixtures/
+  mocks: test/mocks/
+  
+  # Coverage settings
+  coverage:
+    exclude:
+      - '**/*.g.dart'
+      - '**/*.freezed.dart'
+      - '**/firebase_options.dart'
+      - 'lib/main.dart'
+    
+  # Test timeouts
+  timeouts:
+    unit: 30s
+    widget: 60s
+    integration: 300s
+
+# Mock data for testing
+mock_data:
+  users:
+    - id: '1'
+      name: 'Test Owner'
+      email: 'owner@test.com'
+      role: 'owner'
+    - id: '2' 
+      name: 'Test Manager'
+      email: 'manager@test.com'
+      role: 'manager'
+  
+  customers:
+    - id: '1'
+      name: 'Ahmed Ali Traders'
+      phone: '+92 300 1234567'
+      email: 'ahmed@alitraders.com'
+    - id: '2'
+      name: 'Sara Electronics'
+      phone: '+92 301 9876543'
+      email: 'sara@electronics.com'
+  
+  products:
+    - id: '1'
+      name: 'Wireless Headphones'
+      category: 'Electronics'
+      purchase_price: 2500.0
+      selling_price: 3500.0
+      stock: 25
+    - id: '2'
+      name: 'Office Chair'
+      category: 'Furniture'
+      purchase_price: 8000.0
+      selling_price: 12000.0
+      stock: 10
+
+# Test scenarios
+test_scenarios:
+  authentication:
+    - valid_signup
+    - invalid_email_signup
+    - duplicate_email_signup
+    - valid_login
+    - invalid_credentials_login
+    - logout
+    - password_change
+  
+  invoice_management:
+    - create_invoice
+    - edit_invoice
+    - delete_invoice
+    - generate_pdf
+    - mark_as_paid
+  
+  inventory:
+    - add_product
+    - update_stock
+    - low_stock_alert
+    - product_search
+  
+  financial:
+    - add_expense
+    - credit_debit_account
+    - payment_reminder
+    - financial_summary
+  
+  sync:
+    - cloud_sync
+    - offline_mode
+    - conflict_resolution

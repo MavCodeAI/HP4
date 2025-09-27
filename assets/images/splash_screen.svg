@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1976D2;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2196F3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0D47A1;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="iconGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E3F2FD;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1080" height="1920" fill="url(#bgGradient)"/>
+  
+  <!-- Decorative Elements -->
+  <circle cx="200" cy="300" r="50" fill="#FFFFFF" opacity="0.1"/>
+  <circle cx="880" cy="500" r="30" fill="#FFFFFF" opacity="0.15"/>
+  <circle cx="150" cy="1400" r="40" fill="#FFFFFF" opacity="0.1"/>
+  <circle cx="930" cy="1600" r="35" fill="#FFFFFF" opacity="0.12"/>
+  
+  <!-- Main App Icon -->
+  <circle cx="540" cy="800" r="180" fill="url(#iconGradient)" stroke="#FFFFFF" stroke-width="4"/>
+  
+  <!-- Calculator Icon Inside -->
+  <rect x="460" y="720" width="160" height="160" rx="12" ry="12" fill="#1976D2" stroke="#0D47A1" stroke-width="2"/>
+  
+  <!-- Screen -->
+  <rect x="475" y="735" width="130" height="35" rx="4" ry="4" fill="#263238"/>
+  
+  <!-- Currency Display -->
+  <text x="540" y="755" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#4CAF50">Rs. 25,000</text>
+  
+  <!-- Calculator Buttons -->
+  <!-- Row 1 -->
+  <rect x="480" y="780" width="20" height="20" rx="2" fill="#E3F2FD" stroke="#BBDEFB"/>
+  <rect x="510" y="780" width="20" height="20" rx="2" fill="#E3F2FD" stroke="#BBDEFB"/>
+  <rect x="540" y="780" width="20" height="20" rx="2" fill="#E3F2FD" stroke="#BBDEFB"/>
+  <rect x="570" y="780" width="20" height="20" rx="2" fill="#FF9800" stroke="#F57C00"/>
+  
+  <!-- Row 2 -->
+  <rect x="480" y="810" width="20" height="20" rx="2" fill="#E3F2FD" stroke="#BBDEFB"/>
+  <rect x="510" y="810" width="20" height="20" rx="2" fill="#E3F2FD" stroke="#BBDEFB"/>
+  <rect x="540" y="810" width="20" height="20" rx="2" fill="#E3F2FD" stroke="#BBDEFB"/>
+  <rect x="570" y="810" width="20" height="20" rx="2" fill="#FF9800" stroke="#F57C00"/>
+  
+  <!-- Row 3 -->
+  <rect x="480" y="840" width="20" height="20" rx="2" fill="#E3F2FD" stroke="#BBDEFB"/>
+  <rect x="510" y="840" width="20" height="20" rx="2" fill="#E3F2FD" stroke="#BBDEFB"/>
+  <rect x="540" y="840" width="20" height="20" rx="2" fill="#E3F2FD" stroke="#BBDEFB"/>
+  <rect x="570" y="840" width="20" height="20" rx="2" fill="#FF9800" stroke="#F57C00"/>
+  
+  <!-- App Title -->
+  <text x="540" y="1080" font-family="Arial, sans-serif" font-size="48" font-weight="bold" text-anchor="middle" fill="#FFFFFF">HisaabPlus</text>
+  
+  <!-- Subtitle -->
+  <text x="540" y="1130" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#E3F2FD">Professional Business Management</text>
+  
+  <!-- Version -->
+  <text x="540" y="1170" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#BBDEFB">Version 4.0</text>
+  
+  <!-- Features List -->
+  <text x="540" y="1250" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#FFFFFF">✨ Complete Business Solution</text>
+  <text x="540" y="1280" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#FFFFFF">💰 PKR Currency Support</text>
+  <text x="540" y="1310" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#FFFFFF">📊 Advanced Analytics</text>
+  <text x="540" y="1340" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#FFFFFF">☁️ Cloud Sync</text>
+  <text x="540" y="1370" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#FFFFFF">🔐 Secure & Private</text>
+  
+  <!-- Footer -->
+  <text x="540" y="1700" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#BBDEFB">Made with ❤️ for Pakistani Businesses</text>
+  
+  <!-- Loading Animation Dots -->
+  <circle cx="500" cy="1780" r="6" fill="#FFFFFF" opacity="0.6">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite" begin="0s"/>
+  </circle>
+  <circle cx="540" cy="1780" r="6" fill="#FFFFFF" opacity="0.6">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite" begin="0.5s"/>
+  </circle>
+  <circle cx="580" cy="1780" r="6" fill="#FFFFFF" opacity="0.6">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite" begin="1s"/>
+  </circle>
+</svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="256" cy="256" r="240" fill="#1976D2" stroke="#0D47A1" stroke-width="8"/>
+  
+  <!-- Inner Circle -->
+  <circle cx="256" cy="256" r="200" fill="#2196F3" opacity="0.9"/>
+  
+  <!-- Calculator/Money Icon -->
+  <rect x="160" y="140" width="192" height="232" rx="12" ry="12" fill="#FFFFFF" stroke="#E3F2FD" stroke-width="2"/>
+  
+  <!-- Screen -->
+  <rect x="180" y="160" width="152" height="40" rx="4" ry="4" fill="#263238"/>
+  
+  <!-- Currency Symbol (Rs.) -->
+  <text x="256" y="185" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#4CAF50">Rs.</text>
+  
+  <!-- Calculator Buttons Grid -->
+  <!-- Row 1 -->
+  <rect x="185" y="220" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="220" y="220" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="255" y="220" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="290" y="220" width="25" height="25" rx="3" fill="#FF9800" stroke="#F57C00"/>
+  
+  <!-- Row 2 -->
+  <rect x="185" y="255" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="220" y="255" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="255" y="255" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="290" y="255" width="25" height="25" rx="3" fill="#FF9800" stroke="#F57C00"/>
+  
+  <!-- Row 3 -->
+  <rect x="185" y="290" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="220" y="290" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="255" y="290" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="290" y="290" width="25" height="25" rx="3" fill="#FF9800" stroke="#F57C00"/>
+  
+  <!-- Row 4 -->
+  <rect x="185" y="325" width="60" height="25" rx="3" fill="#4CAF50" stroke="#388E3C"/>
+  <rect x="255" y="325" width="25" height="25" rx="3" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="290" y="325" width="25" height="25" rx="3" fill="#FF9800" stroke="#F57C00"/>
+  
+  <!-- Numbers on buttons -->
+  <text x="197" y="237" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">7</text>
+  <text x="232" y="237" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">8</text>
+  <text x="267" y="237" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">9</text>
+  <text x="302" y="237" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#FFFFFF">÷</text>
+  
+  <text x="197" y="272" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">4</text>
+  <text x="232" y="272" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">5</text>
+  <text x="267" y="272" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">6</text>
+  <text x="302" y="272" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#FFFFFF">×</text>
+  
+  <text x="197" y="307" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">1</text>
+  <text x="232" y="307" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">2</text>
+  <text x="267" y="307" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">3</text>
+  <text x="302" y="307" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#FFFFFF">-</text>
+  
+  <text x="215" y="342" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#FFFFFF">0</text>
+  <text x="267" y="342" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#424242">.</text>
+  <text x="302" y="342" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#FFFFFF">+</text>
+  
+  <!-- App Name -->
+  <text x="256" y="420" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#FFFFFF">HisaabPlus</text>
+  
+  <!-- Tagline -->
+  <text x="256" y="445" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#E3F2FD">Business Management</text>
+</svg>
